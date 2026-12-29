@@ -1,3 +1,4 @@
+
 # Hi, I'm Naman Maithani 👋
 
 ### AI Engineer | Forward Deployed Engineering | Full-Stack Developer
@@ -6,14 +7,14 @@ I'm a BCA student at Manipal University Jaipur and a software developer passiona
 
 I enjoy taking ideas from concept to implementation, solving real-world engineering problems, and using AI to build software that delivers meaningful business value.
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
@@ -29,31 +30,24 @@ I enjoy taking ideas from concept to implementation, solving real-world engineer
 ## 🛠️ Technologies & Tools
 
 **Programming Languages**
-
 - Python, C#, JavaScript, TypeScript
 
 **Frontend Development**
-
 - React.js, HTML, CSS
 
 **Backend Development**
-
 - Python, Flask, .NET Core, ASP.NET MVC, Node.js
 
 **Databases**
-
 - PostgreSQL, Microsoft SQL Server, MySQL
 
 **APIs & Integration**
-
-- REST APIs, CRM Integrations
+- REST APIs, CRM Integration Workflows
 
 **DevOps & Development Tools**
-
 - Git, Docker, Azure Pipelines
 
 **AI & Automation**
-
 - LLM Applications, AI Agents, AI-assisted Development, Claude Code, OpenAI Codex
 
 ---
@@ -63,8 +57,6 @@ I enjoy taking ideas from concept to implementation, solving real-world engineer
 ### 🚀 REVNEX — GTM Revenue Intelligence Platform
 
 **Building intelligent systems for the entire customer revenue lifecycle.**
-
-
 
 REVNEX is an AI-assisted Go-To-Market (GTM) Revenue Intelligence Platform designed to unify customer intelligence, understand engagement, identify buying signals, and support intelligent revenue workflows.
 
@@ -133,15 +125,27 @@ September 2024 – March 2027 (Expected)
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=namanmaithani16-design&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=namanmaithani16-design\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=namanmaithani16-design&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=namanmaithani16-design\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=namanmaithani16-design&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=namanmaithani16-design&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=namanmaithani16-design&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=namanmaithani16-design\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=namanmaithani16-design&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/naman-maithani-32a11a373/](https://www.linkedin.com/in/naman-maithani-32a11a373/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/namanmaithani16-design](https://github.com/namanmaithani16-design)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/naman-maithani-32a11a373/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/namanmaithani16-design">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 I'm always interested in connecting with engineers, founders, and teams building innovative AI products, automation systems, and useful software.
 
