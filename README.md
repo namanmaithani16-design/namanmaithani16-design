@@ -1,78 +1,148 @@
 # Hi, I'm Naman Maithani 👋
 
-### Python Developer | AI-Assisted Software Development | GTM Automation
+### AI Engineer | Forward Deployed Engineering | Full-Stack Developer
 
-I'm a BCA student at Manipal University Jaipur, interested in building practical software applications, AI-assisted development, and automation.
+I'm a BCA student at Manipal University Jaipur and a software developer passionate about building practical software products, AI-powered applications, and intelligent automation systems.
 
-I enjoy turning ideas into working software and exploring how technology can solve real-world business problems.
+I enjoy taking ideas from concept to implementation, solving real-world engineering problems, and using AI to build software that delivers meaningful business value.
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+\</p>
+
+---
 
 ## 🚀 About Me
 
 - 🎓 Pursuing Bachelor of Computer Applications (BCA), expected March 2027.
 - 💻 Completed a three-month Python Development Internship at NovaNectar Services Pvt. Ltd.
-- 🐍 Focused on Python development and practical software engineering.
-- 🤖 Experienced in AI-assisted development using Claude Code and OpenAI Codex.
-- 🔭 Currently building REVNEX, a GTM Revenue Intelligence Platform.
-- 🎯 Interested in Python Development, AI Automation, and GTM Engineering.
+- 🏆 Completed **Forward Deployed Engineering – Take AI from Demo to Production** by Varsity by InterviewBit.
+- 🤖 Exploring AI Engineering, LLM applications, AI agents, and intelligent automation.
+- 🔭 Building **REVNEX**, an AI-assisted GTM Revenue Intelligence Platform.
+- ⚡ Interested in Forward Deployed Engineering, AI Engineering, and Full-Stack Development.
 
 ## 🛠️ Technologies & Tools
 
-- **Programming:** Python
-- **Frontend:** React.js
-- **Backend:** Python, Flask
-- **Database:** PostgreSQL, SQL (project experience)
-- **Development Tools:** Git, Docker
-- **AI Development Tools:** Claude Code, OpenAI Codex
+**Programming Languages**
+
+- Python, C#, JavaScript, TypeScript
+
+**Frontend Development**
+
+- React.js, HTML, CSS
+
+**Backend Development**
+
+- Python, Flask, .NET Core, ASP.NET MVC, Node.js
+
+**Databases**
+
+- PostgreSQL, Microsoft SQL Server, MySQL
+
+**APIs & Integration**
+
+- REST APIs, CRM Integrations
+
+**DevOps & Development Tools**
+
+- Git, Docker, Azure Pipelines
+
+**AI & Automation**
+
+- LLM Applications, AI Agents, AI-assisted Development, Claude Code, OpenAI Codex
+
+---
 
 ## 🌟 Featured Project
 
-### REVNEX — GTM Revenue Intelligence Platform
+### 🚀 REVNEX — GTM Revenue Intelligence Platform
 
-An AI-assisted platform designed to bring customer and revenue intelligence together and help teams prioritise meaningful sales activities.
+**Building intelligent systems for the entire customer revenue lifecycle.**
 
-Key areas of development:
 
-- Company engagement scoring with explainable signals.
-- CRM opportunity synchronisation workflows.
-- Buying signal identification and analysis.
-- AI-assisted sales outreach generation.
-- Backend APIs and frontend integration.
-- Performance evaluation and optimisation.
 
-**My contribution:** Product planning, feature workflows, architecture decisions, and directing AI-assisted implementation using Claude Code.
+REVNEX is an AI-assisted Go-To-Market (GTM) Revenue Intelligence Platform designed to unify customer intelligence, understand engagement, identify buying signals, and support intelligent revenue workflows.
 
-## 💼 Experience
+**Key Development Areas**
 
-**Python Developer Intern — NovaNectar Services Pvt. Ltd.**
+- 📊 Explainable company engagement scoring.
+- 🔗 HubSpot Deals and Salesforce Opportunities synchronization workflows.
+- 🎯 Buying signal identification and analysis.
+- 🤖 AI-assisted sales outreach generation.
+- 🔍 Company research and lead enrichment.
+- ⚙️ Backend APIs, data pipelines, and frontend integration.
 
-*April 2026 – June 2026*
+**My Role:** Independent project development, product architecture, feature planning, backend and frontend integration, and AI-assisted implementation.
 
-Worked on employee monitoring software using Python, React.js, and the company's existing SQL database.
+**Technology Stack:** Python, React, TypeScript, PostgreSQL, Docker, Redis, REST APIs.
+
+[View REVNEX Repository →](https://github.com/namanmaithani16-design/REVNEX)
+
+---
+
+## 🏆 Certifications & Achievements
+
+### Forward Deployed Engineering – Take AI from Demo to Production
+
+- **Issuing Organization:** Varsity by InterviewBit
+- **Completion:** December 2026
+- **Focus Areas:** AI Engineering, AI Agents, LLM Applications, Production AI Systems.
+- **Achievement:** Certificate of Excellence.
+
+---
+
+## 💼 Professional Experience
+
+### Python Developer Intern — NovaNectar Services Pvt. Ltd.
+
+*April 2026 – June 2026 | Dehradun, India*
+
+- Contributed to the development of employee monitoring software (ISMS).
+- Worked on backend development using Python.
+- Developed frontend functionality using React.js.
+- Integrated application functionality with the company's existing SQL database.
+- Gained practical experience in full-stack application development and database integration.
+
+---
 
 ## 🎓 Education
 
-**Bachelor of Computer Applications (BCA)**  
-Manipal University Jaipur  
-Expected Graduation: March 2027
+### Bachelor of Computer Applications (BCA)
 
-## 🤝 Connect With Me
+**Manipal University Jaipur**
 
-- LinkedIn: [Naman Maithani](https://www.linkedin.com/in/naman-maithani-32a11a373/)
-- GitHub: [@namanmaithani16-design](https://github.com/namanmaithani16-design)
+September 2024 – March 2027 (Expected)
 
-I'm always interested in connecting with developers, founders, and people building useful technology.
+---
 
-<!--
-**namanmaithani16-design/namanmaithani16-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎯 Current Focus
 
-Here are some ideas to get you started:
+- Forward Deployed Engineering (FDE)
+- AI Engineering and AI Agents
+- LLM-powered Applications
+- Full-Stack Product Development
+- GTM Engineering and Revenue Intelligence
+- Production-ready AI Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=namanmaithani16-design&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=namanmaithani16-design\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=namanmaithani16-design&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=namanmaithani16-design\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=namanmaithani16-design&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=namanmaithani16-design\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/naman-maithani-32a11a373/](https://www.linkedin.com/in/naman-maithani-32a11a373/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/namanmaithani16-design](https://github.com/namanmaithani16-design)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+I'm always interested in connecting with engineers, founders, and teams building innovative AI products, automation systems, and useful software.
+
+**Turning ideas into working software. Building with AI. Engineering for real-world impact.** 🚀
